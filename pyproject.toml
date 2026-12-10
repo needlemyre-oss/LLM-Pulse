@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-pulse"
+version = "0.1.0"
+description = "Find, inspect and benchmark local LLM servers (Ollama, LM Studio, llama.cpp, vLLM...) in one command."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["llm", "ollama", "llama.cpp", "lm-studio", "vllm", "benchmark", "local-ai", "self-hosted", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.scripts]
+llm-pulse = "llm_pulse:main"
+
+[tool.setuptools]
+py-modules = ["llm_pulse"]
